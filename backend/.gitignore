@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+.env
+data/uploads/*
+data/indexes/*
+!data/uploads/.gitkeep
+!data/indexes/.gitkeep

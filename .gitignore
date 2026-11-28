@@ -1,0 +1,17 @@
+.DS_Store
+.vscode/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend build output and dependencies
+node_modules/
+dist/

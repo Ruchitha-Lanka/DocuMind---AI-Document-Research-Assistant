@@ -1,0 +1,21 @@
+<CodeBlock language="gitignore" editable>
+.env
+.env.*
+!.env.example
+
+
+venv/
+.venv/
+pycache/
+*.pyc
+
+node_modules/
+dist/
+build/
+
+.vscode/
+.DS_Store
+Thumbs.db
+
+*.pdf
+</CodeBlock>
